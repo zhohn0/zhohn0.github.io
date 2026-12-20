@@ -136,6 +136,18 @@
   font-size: $type-size-4;
 }
 
+.author__affiliation {
+  margin: 0;
+  font-family: $sans-serif;
+  font-size: $type-size-6;
+  color: $dark-gray;
+
+  @include breakpoint($large) {
+    margin-top: 4px;
+    margin-bottom: 10px;
+  }
+}
+
 .author__bio {
   margin: 0;
 
